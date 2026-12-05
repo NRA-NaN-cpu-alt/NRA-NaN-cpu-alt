@@ -1,7 +1,7 @@
 # Hai, aku NORRRRRRAA
 
-Data enthusiast building smalL
-Currently exploring quantitative analysis, backtesting, and data pipelines.
+Data enthusiast building smalL. 
+currently exploring quantitative analysis, backtesting, web dev, data predict and data pipelines.
 
 ## Stack
 
