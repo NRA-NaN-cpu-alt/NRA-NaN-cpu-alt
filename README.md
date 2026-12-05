@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hai, aku NORRRRRRAA
 
-<!--
-**NRA-NaN-cpu-alt/NRA-NaN-cpu-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast building smalL
+Currently exploring quantitative analysis, backtesting, and data pipelines.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python, pandas, SciPy, matplotlib, SQL, SQLite, Git, GitHub Actions.\
+
+## Proyek
+- [invest-backtest](https://github.com/NRA-NaN-cpu-alt/invest-backtest) - backtest strategi saham, trs ngecek SMA crossover beneran ngalahin buy and hold
+- on going tungguin yak
+- on going tungguin yak
+
+ALTER EGOO ASLINYA AHLI MENGGABUT DAN MAM XIXIXI
